@@ -53,7 +53,7 @@ public class FromBiodata extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        jPanel1.setBackground(new java.awt.Color(255, 204, 255));
+        jPanel1.setBackground(new java.awt.Color(255, 102, 102));
 
         jLabel1.setText("Biodata");
 
